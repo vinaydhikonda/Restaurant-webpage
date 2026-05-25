@@ -1,0 +1,267 @@
+*{
+    margin: 0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    background-color: #e8ffe1;
+    background-image: linear-gradient(to top,rgb(149, 255, 149),#e8ffe1);
+    background-repeat:no-repeat;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    border-bottom: 1px solid rgb(43, 255, 0);
+    width: 100%;
+}
+.navbar h1{
+    font-weight: bold;
+    font-family: changa one;
+}
+.navbar ul{
+    display: flex;
+    list-style: none;
+}
+.navbar ul li{
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    font-size: larger;
+    cursor: pointer;
+    transition: 0.3s all ease;
+}
+.navbar ul li:hover{
+    color: darkgreen;
+    transform: scale(1.08);
+    transition: 0.3s ease all;
+    
+}
+.part-1{
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.part-1 h1 {
+    font-family:Archivo Black ;
+    font-size: 50px;
+    margin: 20px;
+}
+.part-1 p{
+    font-family:"pacifico";
+    margin: 10px;
+    color: rgb(38, 177, 0);
+}
+.part-1 button{
+    margin: 60px;
+    padding: 20px;
+    font-size: larger;
+    border: none;
+    border-radius: 30px;
+    background: green;
+    background-image: linear-gradient(to left,green,rgb(125, 239, 125));
+    color: white;
+    font-family: changa one;
+    transition: 0.3s all ease;
+}
+.part-1 button:hover{
+    transform: scale(1.07);
+    transition: 0.3s ease all;
+}
+.part-2{
+    height: auto; 
+}
+.part-2 .welcometext{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 50px;
+    border-top: 4px solid darkgreen;
+    border-bottom: 4px solid darkgreen;
+
+}
+.part-2 .hotel{
+    display: flex;
+    justify-content: center;
+    margin: 30px;
+}
+.part-2 img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50px;
+}
+.welcometext h1 {
+    margin: 20px;
+    font-family: archivo black;
+    border-bottom:1px solid darkgreen ;
+}
+.welcometext p{
+    margin: 20px;
+    padding: 40px;
+    font-family: pacifico;
+    color: darkgreen;
+}
+.welcometext button{
+    margin: 20px;
+    margin: 60px;
+    padding: 20px;
+    font-size: larger;
+    border: none;
+    border-radius: 30px;
+    background: green;
+    background-image: linear-gradient(to left,green,rgb(125, 239, 125));
+    color: white;
+    font-family: changa one;
+
+
+}
+.welcometext{
+    background-color: white;
+    background-image: linear-gradient(to top,rgb(120, 198, 120),rgb(76, 161, 76));
+}
+.part-3{
+    height: auto;
+}
+.part-3 .ourdish{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    margin: 50px;
+}
+.ourdish h1{
+    font-family: archivo black;
+}
+.ourdish p{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: darkgreen;
+}
+.part-3 .dishcards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.dishcards .dcard1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 400px;
+    margin: 20px;
+    box-shadow: 0 0 20px rgba(0, 122, 4, 0.5);
+}
+.dcard1 .text1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(0, 255, 98);
+    background-image: linear-gradient(to left,green,lightgreen);
+    padding: 20px;
+}
+.dcard1 img {
+    transition: 0.3s all ease;
+}
+.dcard1 img:hover{
+    transform: scale(1.09);
+    transition: 0.3s ease all;
+}
+.text1 h1{
+    font-family:archivo black ;  
+    color: white;
+    border-bottom: 1px solid green;
+}
+.text1 .about{
+    font-family:pacifico;
+    color:black;
+}
+.text1 .price{
+    font-family:changa one;
+    color: darkgreen;
+    font-size: larger;
+}
+.part-4{
+    height: 120vh;
+}
+.text-11{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(115, 180, 115);
+    background-image: linear-gradient(to bottom,green,lightgreen);
+    border-bottom: 1px solid darkgreen;
+    padding: 20px;
+}
+.text-11 h1{
+    font-family: archivo black;
+}
+.text-11 p{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.reviewcards{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    height:100vh ;
+    margin: 30px;
+}
+.Rcard1{
+    width: 100%;
+    max-width: 400px;
+    margin: 20px;
+    background-color: green;
+    padding: 50px;
+    border: 3px solid darkgreen;
+    background-image: linear-gradient(to right,rgb(39, 82, 39),rgb(23, 154, 23));
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(0, 93, 49, 0.625);
+}
+.review{
+    font-family: pacifico;
+    color:black;
+}
+.reviewer{
+    font-family: archivo black;
+    margin-top: 10px;
+}  
+.part-5{
+    height:50vh ;
+    background-color: rgb(111, 111, 111);
+    background-image: linear-gradient(to top, gray,black);
+} 
+.part-5 .table{
+ display: flex;
+ flex-direction: column;
+ justify-content:end;
+ align-items: start;
+ height: 50vh;
+ margin: 30px;
+}
+.table ul{
+    list-style: none;
+    font-family: pacifico;
+}
+.table h1{
+    font-family: archivo black;
+    color: white;
+}
+
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height:10vh;
+    background-color: black;
+    color: white;
+}
+footer
