@@ -20,6 +20,7 @@ body{
 .navbar h1{
     font-weight: bold;
     font-family: changa one;
+    font-size: 1.5rem ;
 }
 .navbar ul{
     display: flex;
@@ -29,7 +30,7 @@ body{
     padding: 20px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     font-weight: bold;
-    font-size: larger;
+    font-size: 1rem;
     cursor: pointer;
     transition: 0.3s all ease;
 }
@@ -48,18 +49,19 @@ body{
 }
 .part-1 h1 {
     font-family:Archivo Black ;
-    font-size: 50px;
+    font-size:2rem ;
     margin: 20px;
 }
 .part-1 p{
     font-family:"pacifico";
     margin: 10px;
     color: rgb(38, 177, 0);
+    font-size: 0.7rem;
 }
-.part-1 button{
+.part-1 a{
     margin: 60px;
     padding: 20px;
-    font-size: larger;
+    font-size: 1rem;
     border: none;
     border-radius: 30px;
     background: green;
@@ -67,6 +69,7 @@ body{
     color: white;
     font-family: changa one;
     transition: 0.3s all ease;
+    text-decoration: none;
 }
 .part-1 button:hover{
     transform: scale(1.07);
@@ -80,7 +83,7 @@ body{
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    padding: 50px;
+    padding: 40px;
     border-top: 4px solid darkgreen;
     border-bottom: 4px solid darkgreen;
 
@@ -99,18 +102,19 @@ body{
     margin: 20px;
     font-family: archivo black;
     border-bottom:1px solid darkgreen ;
+    font-size: 2rem;
 }
 .welcometext p{
     margin: 20px;
     padding: 40px;
     font-family: pacifico;
     color: darkgreen;
+    font-size: 1rem;
 }
 .welcometext button{
-    margin: 20px;
     margin: 60px;
     padding: 20px;
-    font-size: larger;
+    font-size: 1.5rem;
     border: none;
     border-radius: 30px;
     background: green;
@@ -137,10 +141,12 @@ body{
 }
 .ourdish h1{
     font-family: archivo black;
+    font-size: 2.3rem;
 }
 .ourdish p{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     color: darkgreen;
+    font-size: 1rem;
 }
 .part-3 .dishcards{
     display: flex;
@@ -169,6 +175,7 @@ body{
 }
 .dcard1 img {
     transition: 0.3s all ease;
+    width: 400px;
 }
 .dcard1 img:hover{
     transform: scale(1.09);
@@ -178,15 +185,17 @@ body{
     font-family:archivo black ;  
     color: white;
     border-bottom: 1px solid green;
+    font-size: 2rem;
 }
 .text1 .about{
     font-family:pacifico;
     color:black;
+    font-size: 1rem;
 }
 .text1 .price{
     font-family:changa one;
     color: darkgreen;
-    font-size: larger;
+    font-size: 1rem;
 }
 .part-4{
     height: 120vh;
@@ -203,9 +212,11 @@ body{
 }
 .text-11 h1{
     font-family: archivo black;
+    font-size: 2rem;
 }
 .text-11 p{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1rem;
 }
 .reviewcards{
     display: flex;
@@ -229,13 +240,15 @@ body{
 .review{
     font-family: pacifico;
     color:black;
+    font-size: 1rem;
 }
 .reviewer{
     font-family: archivo black;
     margin-top: 10px;
+    font-size: 1rem;
 }  
 .part-5{
-    height:50vh ;
+    height:100vh ;
     background-color: rgb(111, 111, 111);
     background-image: linear-gradient(to top, gray,black);
 } 
@@ -250,10 +263,12 @@ body{
 .table ul{
     list-style: none;
     font-family: pacifico;
+    font-size: 1rem;
 }
 .table h1{
     font-family: archivo black;
     color: white;
+    font-size: 2rem;
 }
 
 footer{
@@ -263,5 +278,106 @@ footer{
     height:10vh;
     background-color: black;
     color: white;
+    font-size: 1rem;
 }
-footer
+@media (max-width:768px){
+    .navbar h1{
+        font-size:0.8rem ;
+        margin: 0px;
+    }
+    .navbar ul li{
+        font-size: 0.5rem;
+        padding: 5px;
+        margin: 0px;
+    }
+    nav{
+        width: 1;
+    }
+    body{
+        height: 100vh;
+    }
+    .part-1{
+        height: 50vh;
+    }
+    .part-1 h1{
+        font-size: 1rem;
+        margin: 20px;
+    }
+    .dcard1 img{
+        width: 150px;
+    }
+    .part-1 a{
+        font-size: 0.5rem;
+        padding: 10px;
+    }
+    .welcometext h1{
+        font-size: 1rem;
+    }
+    .part-2 .welcometext{
+        padding: 5px;
+    }
+    .welcometext p{
+        padding: 10px;
+        margin: 10px;
+        font-size: 0.5rem;
+    }
+    .welcometext button{
+        margin: 20px;
+        padding: 10px;
+        font-size: 0.6rem;
+    }
+    .part-2 img{
+        border-radius: 12px;
+    }
+    .ourdish h1{
+        font-size: 1.1rem;
+    }
+    .ourdish p{
+        font-size: 0.5rem;
+    }
+    .text1 h1{
+        font-size: 0.8rem;
+    }
+    .text1 .about{
+        font-size: 0.5rem;
+    }
+    .text1 .price{
+        font-size: 0.6rem;
+    }
+    .dishcards .dcard1{
+    width: 100%;
+    max-width: 150px;
+    margin: 20px;
+    }
+
+    .text-11 h1{
+        font-size: 0.9rem;
+    }
+    .text-11 p{
+        font-size: 0.6em;
+    }
+    .review{
+        font-size: 0.6rem;
+    }
+    .reviewer{
+        font-size: 0.7rem;
+    }
+    .Rcard1{
+        padding: 20px;
+        width: 100%;
+        max-width: 400px;
+    }
+    .table h1{
+        font-size: .9rem;
+    }
+    .table ul{
+        font-size: 0.6rem;
+    }
+    footer{
+        font-size: 0.6rem;
+        height: 5vh;
+    }
+    .part-5{
+        height: 50vh;
+    }
+}
